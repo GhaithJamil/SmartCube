@@ -47,5 +47,6 @@ GitHub for version control
 
 
 To show report after tests execution:
-npx playwright show-report 
+npx playwright test --reporter=html 
+npx playwright show-report
 
